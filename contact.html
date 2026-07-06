@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact us for inquiries, support, and feedback. Reach out via email, phone, or our contact form.">
+    <meta name="keywords" content="contact, contact us, customer support, get in touch, email, phone">
+    <meta name="author" content="AI High">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Contact Us - AI High">
+    <meta property="og:description" content="Get in touch with us for inquiries, support, and feedback.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ai-high.com/contact">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Contact Us - AI High">
+    <meta name="twitter:description" content="Get in touch with us for inquiries, support, and feedback.">
+
+    <title>Contact Us - AI High</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <header>
+                <h1>Contact Us</h1>
+                <p>We'd love to hear from you. Get in touch with us using the information below or fill out our contact form.</p>
+            </header>
+
+            <section aria-labelledby="contact-info">
+                <h2 id="contact-info">Contact Information</h2>
+                <address>
+                    <p>
+                        <strong>Email:</strong>
+                        <a href="mailto:info@ai-high.com">info@ai-high.com</a>
+                    </p>
+                    <p>
+                        <strong>Phone:</strong>
+                        <a href="tel:+1234567890">+1 (234) 567-890</a>
+                    </p>
+                    <p>
+                        <strong>Address:</strong><br>
+                        123 Tech Street<br>
+                        Innovation City, IC 12345<br>
+                        United States
+                    </p>
+                </address>
+            </section>
+
+            <section aria-labelledby="contact-form">
+                <h2 id="contact-form">Send Us a Message</h2>
+                <form action="/submit-contact" method="POST">
+                    <div>
+                        <label for="name">Name <span aria-label="required">*</span></label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            required
+                            aria-required="true"
+                            placeholder="Your full name">
+                    </div>
+
+                    <div>
+                        <label for="email">Email <span aria-label="required">*</span></label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required
+                            aria-required="true"
+                            placeholder="your.email@example.com">
+                    </div>
+
+                    <div>
+                        <label for="phone">Phone</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="+1 (234) 567-890">
+                    </div>
+
+                    <div>
+                        <label for="subject">Subject <span aria-label="required">*</span></label>
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            required
+                            aria-required="true"
+                            placeholder="Brief subject of your message">
+                    </div>
+
+                    <div>
+                        <label for="message">Message <span aria-label="required">*</span></label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            required
+                            aria-required="true"
+                            placeholder="Your message here..."></textarea>
+                    </div>
+
+                    <div>
+                        <button type="submit">Send Message</button>
+                    </div>
+                </form>
+            </section>
+
+            <section aria-labelledby="business-hours">
+                <h2 id="business-hours">Business Hours</h2>
+                <dl>
+                    <dt>Monday - Friday:</dt>
+                    <dd>9:00 AM - 6:00 PM</dd>
+
+                    <dt>Saturday:</dt>
+                    <dd>10:00 AM - 4:00 PM</dd>
+
+                    <dt>Sunday:</dt>
+                    <dd>Closed</dd>
+                </dl>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AI High. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+            <ul>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="terms.html">Terms of Service</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+</html>
